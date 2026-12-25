@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "125924628001",
+    "project_id": "dalua-86645",
+    "storage_bucket": "dalua-86645.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:125924628001:android:2cfde4b74369d8abe2f560",
+        "android_client_info": {
+          "package_name": "com.dalua.mensagens"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJ71RuVHd4uvR53LeGVziRp9-AGH2DChM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
